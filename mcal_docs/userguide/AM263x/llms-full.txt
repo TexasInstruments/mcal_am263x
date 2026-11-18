@@ -5635,8 +5635,6 @@ Can FD controller Message RAM Configuration object structure. This structure wil
 |  uint16 | txBuffNum |  |
 |  uint16 | txFIFONum |  |
 |  uint16 | rxBuffNum |  |
-|  uint16 | rxFIFO0Num |  |
-|  uint16 | rxFIFO1Num |  |
 
 
 
@@ -14375,7 +14373,7 @@ Performance Result through MCSPI with Dma are as follows:
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| can   | 9590    | 1    | 16008    |
+| can   | 9512    | 1    | 15992    |
  
 ### CMPSS
 
@@ -14498,7 +14496,7 @@ Below table is memory footprint with minimum buffer number (RX=2, TX=2).
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| spi   | 6654    | 1    | 2696    |
+| spi   | 6668    | 1    | 2696    |
  
 ### UART
 
