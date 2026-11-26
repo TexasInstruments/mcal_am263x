@@ -147,7 +147,7 @@ Performance Result through MCSPI with Dma are as follows:
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| can   | 9590    | 1    | 16008    |
+| can   | 9512    | 1    | 15992    |
  
 ### CMPSS
 
@@ -171,7 +171,7 @@ Performance Result through MCSPI with Dma are as follows:
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| epwm   | 15325    | 7    | 49048    |
+| epwm   | 15333    | 7    | 49048    |
  
 ### ETH
 
@@ -270,7 +270,7 @@ Below table is memory footprint with minimum buffer number (RX=2, TX=2).
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| spi   | 6654    | 1    | 2696    |
+| spi   | 6668    | 1    | 2696    |
  
 ### UART
 
