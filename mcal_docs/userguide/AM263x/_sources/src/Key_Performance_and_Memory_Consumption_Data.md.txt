@@ -147,7 +147,7 @@ Performance Result through MCSPI with Dma are as follows:
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| can   | 9516    | 1    | 15992    |
+| can   | 9712    | 1    | 15992    |
  
 ### CMPSS
 
