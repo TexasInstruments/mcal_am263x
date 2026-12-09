@@ -14404,7 +14404,7 @@ Performance Result through MCSPI with Dma are as follows:
 
 | Modules   | .text  |  .data  |  .bss  |
 | ------------ | ----------| -------- | ---------- |
-| dma   | 4802    | 16786    | 528    |
+| dma   | 4802    | 402    | 16912    |
  
 ### EPWM
 
